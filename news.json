@@ -1,54 +1,54 @@
 {
-  "fecha": "2026-11-28",
-  "fecha_texto": "Sábado, 28 de noviembre de 2026",
-  "actualizado": "28 nov 2026",
+  "fecha": "2026-11-30",
+  "fecha_texto": "Lunes, 30 de noviembre de 2026",
+  "actualizado": "30 nov 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
-    "etiqueta": "Capacitación en El Salvador",
-    "titular": "Talent Up anuncia formación gratuita en IA",
-    "resumen": "El lanzamiento del 26 de noviembre incluyó cuatro rutas de formación gratuita: inteligencia artificial, análisis de datos, nube y ciberseguridad. El programa busca llegar a hasta 10,000 salvadoreños. Esa cifra es la meta anunciada.",
-    "para_ti": "Si buscás tu primer empleo o querés actualizarte, elegí una ruta según la tarea que querés aprender. La nota de lanzamiento enlaza al portal del programa para consultar requisitos y disponibilidad.",
-    "fuente": "Dinero.com.sv · Lanzamiento de Talent Up",
-    "url": "https://dinero.com.sv/tecnologia/ministerio-de-economia-impulsa-formacion-tecnologica-para-responder-a-la-demanda-del-mercado-laboral/",
-    "visual_numero": "4",
-    "visual_etiqueta": "rutas de formación",
-    "visual_extra": "10 mil",
-    "visual_extra_etiqueta": "meta de participantes"
+    "etiqueta": "Empleo en el oriente",
+    "titular": "La feria virtual de empleo de San Miguel cierra este 30 de noviembre",
+    "resumen": "Tecoloco programó su feria virtual de San Miguel del 20 al 30 de noviembre. El portal permite filtrar por empresa y muestra oportunidades en sectores como industria, comercio y servicios financieros.",
+    "para_ti": "Si buscás trabajo en el oriente, revisá los requisitos y el estado de cada anuncio. Si encontrás un puesto que encaja, adaptá tu CV a las habilidades que solicita.",
+    "fuente": "Tecoloco · Feria de Empleo Virtual San Miguel",
+    "url": "https://feria.tecoloco.com/feria-san-miguel",
+    "visual_numero": "30 nov",
+    "visual_etiqueta": "cierre según el organizador",
+    "visual_extra": "En línea",
+    "visual_extra_etiqueta": "feria de San Miguel"
   },
   "secciones": [
     {
-      "id": "robotica",
-      "nombre": "Robótica",
-      "icono": "🤖",
+      "id": "formacion",
+      "nombre": "Formación técnica",
+      "icono": "🎓",
       "items": [
         {
-          "icono": "🛠️",
-          "titular": "De un circuito al robot que sigue una línea",
-          "resumen": "La Universidad Don Bosco publicó el 6 de noviembre los resultados de Tech Race, donde estudiantes de ingeniería probaron prototipos en retos como laberintos y seguimiento de líneas. Si estás armando un portafolio, documentá cómo probaste tu prototipo y qué cambiaste después de cada falla.",
-          "dato": "6",
-          "dato_etiqueta": "categorías de competencia",
-          "fuente": "Universidad Don Bosco · Tech Race",
-          "url": "https://www.udb.edu.sv/udb/noticia/la-escuela-de-electronica-de-la-udb-celebra-una-nueva-edicion-de-la-competencia--tech-race--"
+          "icono": "💻",
+          "titular": "Cuatro carreras técnicas gratuitas para 2027",
+          "resumen": "La Escuela Superior de Innovación y Tecnología anunció formación virtual en ciberseguridad, software de código abierto, servicios en la nube y operación de centros de datos. Las carreras duran dos años y son asincrónicas. Si ya tenés título de bachiller, revisá el estado de la convocatoria y cuánto tiempo podés dedicar al estudio cada semana.",
+          "dato": "2 años",
+          "dato_etiqueta": "duración anunciada",
+          "fuente": "elsalvador.com · Convocatoria de la ESIT",
+          "url": "https://www.elsalvador.com/noticias/nacional/inscripciones-carreras-tecnicas-gratuitas/1301985/2026/"
         }
       ]
     },
     {
       "id": "habilidades",
-      "nombre": "Habilidades",
+      "nombre": "IA en el trabajo",
       "icono": "🧠",
       "items": [
         {
-          "icono": "💡",
-          "titular": "La UCA formará a quienes asesoran a emprendedores",
-          "resumen": "El BCIE informó el 11 de noviembre que la UCA implementará un diplomado de IA para docentes y personal que orienta a emprendedores. Para una pequeña empresa, el valor previsto es contar con mejor asesoría para validar ideas de negocio. El diplomado está dirigido a formadores.",
-          "dato": "IA aplicada",
-          "dato_etiqueta": "formación para asesores",
-          "fuente": "BCIE · Iniciativa DINAMICA II",
-          "url": "https://www.bcie.org/noticias/formacion-especializada-en-emprendimiento-e-innovacion-con-inteligencia-artificial-en-el-salvador-una-apuesta-del-bcie-la-union-europea-y-kfw"
+          "icono": "📊",
+          "titular": "Cómo evaluar Copilot en una tarea de oficina",
+          "resumen": "ISEADE-FEPADE anunció para el 30 de noviembre el inicio de un posgrado de pago sobre Copilot, con verificación de respuestas y supervisión humana. Podés aplicar esa idea en tu equipo: probá con un reporte de muestra, medí cuánto tardás y revisá los resultados antes de usar el proceso en trabajo real.",
+          "dato": "1 tarea",
+          "dato_etiqueta": "para una primera prueba",
+          "fuente": "ISEADE-FEPADE · Programa del posgrado",
+          "url": "https://iseade.edu.sv/postgrado-en-copilot-ai-business-professional-nov-2026/"
         }
       ]
     }
   ],
-  "nota_editorial": "Consultá los requisitos y fechas en las fuentes originales antes de postularte a un programa."
+  "nota_editorial": "Confirmá los requisitos y el estado de las convocatorias en cada enlace."
 }
