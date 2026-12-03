@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-03",
+  "fecha_texto": "Jueves, 3 de diciembre de 2026",
+  "actualizado": "3 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "IA en el trabajo",
+    "titular": "Una charla gratuita sobre cómo usar IA en el trabajo",
+    "resumen": "Keiser University El Salvador programó para hoy, 3 de diciembre, una charla sobre qué tareas delegar a la IA, cómo revisar sus resultados y cómo medir su aporte. Empieza a las 6:30 p. m. y se ofrece en línea o en Millennium Plaza, con cupo limitado en sala.",
+    "para_ti": "Si coordinás un equipo, llevá una tarea concreta que querés mejorar. Pensá cómo medirías el tiempo y la calidad del resultado antes de adoptar la herramienta.",
+    "fuente": "Keiser University El Salvador · Keiser Talks",
+    "url": "https://keiseruniversity.edu.sv/charlas/",
+    "visual_numero": "6:30",
+    "visual_etiqueta": "p. m. en El Salvador",
+    "visual_extra": "Gratis",
+    "visual_extra_etiqueta": "con registro"
+  },
+  "secciones": [
+    {
+      "id": "habilidades",
+      "nombre": "Datos y automatización",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "PyCon El Salvador anuncia dos días de Python",
+          "resumen": "La comunidad Python SV anunció su conferencia para el 11 y 12 de diciembre en San Salvador, con charlas y actividades prácticas sobre datos, automatización e IA. El programa detallado sigue en preparación. Si estás empezando, pensá en una tarea repetitiva, como ordenar una hoja de cálculo, y usala como punto de partida para aprender.",
+          "dato": "11–12 dic",
+          "dato_etiqueta": "fechas anunciadas",
+          "fuente": "Python SV · PyCon El Salvador",
+          "url": "https://pythonsv.com/pycon/"
+        }
+      ]
+    },
+    {
+      "id": "formacion",
+      "nombre": "Formación técnica",
+      "icono": "🎓",
+      "items": [
+        {
+          "icono": "🏭",
+          "titular": "Qué se aprende en Manufactura Inteligente",
+          "resumen": "La ficha del técnico de ITCA-FEPADE incluye automatización de procesos y mantenimiento preventivo y correctivo de maquinaria. Si vos o alguien de tu familia está comparando carreras, revisá el pensum y preguntá qué equipos se usan en las prácticas y cómo se combina el estudio con la experiencia en empresas.",
+          "dato": "Ver pensum",
+          "dato_etiqueta": "automatización y mantenimiento",
+          "fuente": "ITCA-FEPADE · Ficha académica",
+          "url": "https://www.itca.edu.sv/carreras/tecnico-en-ingenieria-de-manufactura-inteligente/"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "Confirmá horarios, requisitos y disponibilidad con cada institución."
+}
