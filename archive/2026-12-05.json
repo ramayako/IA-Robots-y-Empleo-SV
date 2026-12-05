@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-05",
+  "fecha_texto": "Sábado, 5 de diciembre de 2026",
+  "actualizado": "5 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "IA en el trabajo",
+    "titular": "DevFest San Salvador pone a prueba los agentes de IA",
+    "resumen": "GDG San Salvador programó para el 5 de diciembre una jornada presencial sobre agentes de IA, evaluación de modelos y procesamiento en el propio dispositivo. El programa incluye ejemplos de coordinación de tareas en soporte técnico y logística.",
+    "para_ti": "Si trabajás en soporte o dirigís un negocio, probá con solicitudes ficticias: que el agente las ordene y una persona revise las que queden mal clasificadas. Si estudiás, podés mostrar esa prueba en tu portafolio.",
+    "fuente": "GDG San Salvador · Programa del DevFest",
+    "url": "https://gdg.community.dev/events/details/google-gdg-san-salvador-presents-devfest-2026-desarrollo-y-creacion-en-la-era-de-los-agentes/",
+    "visual_numero": "5 dic",
+    "visual_etiqueta": "fecha programada",
+    "visual_extra": "San Salvador",
+    "visual_extra_etiqueta": "jornada presencial"
+  },
+  "secciones": [
+    {
+      "id": "robotica",
+      "nombre": "Robótica y educación",
+      "icono": "🤖",
+      "items": [
+        {
+          "icono": "🛠️",
+          "titular": "La Olimpiada de Robótica llega a su final",
+          "resumen": "El calendario de WRO El Salvador marca del 8 al 10 de diciembre para la final internacional en San Juan, Puerto Rico. Este año, el reto une robótica y cultura. Para estudiantes y familias en El Salvador, es una idea para un proyecto en casa o en el aula: imaginar cómo un robot podría guiar una visita a un museo y probar si sigue la ruta prevista.",
+          "dato": "8–10 dic",
+          "dato_etiqueta": "fechas de la final internacional",
+          "fuente": "WRO El Salvador · Calendario 2026",
+          "url": "https://www.wroelsalvador.org/temporada-2026/calendario-2026"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Empleo y habilidades",
+      "icono": "📊",
+      "items": [
+        {
+          "icono": "💼",
+          "titular": "Qué mide la exposición del empleo a la IA",
+          "resumen": "La UNESCO recoge una estimación de la OIT y el Banco Mundial de 2024: el 32 % del empleo en El Salvador tenía algún grado de exposición potencial a la IA generativa. La cifra mide qué tareas podrían cambiar y no permite saber cuántos puestos se perderán. Para trabajadores y empleadores, un primer paso es identificar una tarea repetitiva y acordar cómo revisar su calidad si se usa IA.",
+          "dato": "32 %",
+          "dato_etiqueta": "exposición potencial estimada en 2024",
+          "fuente": "UNESCO · Perfil de El Salvador",
+          "url": "https://www.unesco.org/ethics-ai/es/elsalvador"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "Las fechas corresponden a los calendarios de los organizadores. La cifra de exposición laboral es una estimación de 2024."
+}

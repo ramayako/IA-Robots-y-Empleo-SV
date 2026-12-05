@@ -1,54 +1,54 @@
 {
-  "fecha": "2026-12-03",
-  "fecha_texto": "Jueves, 3 de diciembre de 2026",
-  "actualizado": "3 dic 2026",
+  "fecha": "2026-12-05",
+  "fecha_texto": "Sábado, 5 de diciembre de 2026",
+  "actualizado": "5 dic 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
     "etiqueta": "IA en el trabajo",
-    "titular": "Una charla gratuita sobre cómo usar IA en el trabajo",
-    "resumen": "Keiser University El Salvador programó para hoy, 3 de diciembre, una charla sobre qué tareas delegar a la IA, cómo revisar sus resultados y cómo medir su aporte. Empieza a las 6:30 p. m. y se ofrece en línea o en Millennium Plaza, con cupo limitado en sala.",
-    "para_ti": "Si coordinás un equipo, llevá una tarea concreta que querés mejorar. Pensá cómo medirías el tiempo y la calidad del resultado antes de adoptar la herramienta.",
-    "fuente": "Keiser University El Salvador · Keiser Talks",
-    "url": "https://keiseruniversity.edu.sv/charlas/",
-    "visual_numero": "6:30",
-    "visual_etiqueta": "p. m. en El Salvador",
-    "visual_extra": "Gratis",
-    "visual_extra_etiqueta": "con registro"
+    "titular": "DevFest San Salvador pone a prueba los agentes de IA",
+    "resumen": "GDG San Salvador programó para el 5 de diciembre una jornada presencial sobre agentes de IA, evaluación de modelos y procesamiento en el propio dispositivo. El programa incluye ejemplos de coordinación de tareas en soporte técnico y logística.",
+    "para_ti": "Si trabajás en soporte o dirigís un negocio, probá con solicitudes ficticias: que el agente las ordene y una persona revise las que queden mal clasificadas. Si estudiás, podés mostrar esa prueba en tu portafolio.",
+    "fuente": "GDG San Salvador · Programa del DevFest",
+    "url": "https://gdg.community.dev/events/details/google-gdg-san-salvador-presents-devfest-2026-desarrollo-y-creacion-en-la-era-de-los-agentes/",
+    "visual_numero": "5 dic",
+    "visual_etiqueta": "fecha programada",
+    "visual_extra": "San Salvador",
+    "visual_extra_etiqueta": "jornada presencial"
   },
   "secciones": [
     {
-      "id": "habilidades",
-      "nombre": "Datos y automatización",
-      "icono": "💻",
+      "id": "robotica",
+      "nombre": "Robótica y educación",
+      "icono": "🤖",
       "items": [
         {
-          "icono": "🧰",
-          "titular": "PyCon El Salvador anuncia dos días de Python",
-          "resumen": "La comunidad Python SV anunció su conferencia para el 11 y 12 de diciembre en San Salvador, con charlas y actividades prácticas sobre datos, automatización e IA. El programa detallado sigue en preparación. Si estás empezando, pensá en una tarea repetitiva, como ordenar una hoja de cálculo, y usala como punto de partida para aprender.",
-          "dato": "11–12 dic",
-          "dato_etiqueta": "fechas anunciadas",
-          "fuente": "Python SV · PyCon El Salvador",
-          "url": "https://pythonsv.com/pycon/"
+          "icono": "🛠️",
+          "titular": "La Olimpiada de Robótica llega a su final",
+          "resumen": "El calendario de WRO El Salvador marca del 8 al 10 de diciembre para la final internacional en San Juan, Puerto Rico. Este año, el reto une robótica y cultura. Para estudiantes y familias en El Salvador, es una idea para un proyecto en casa o en el aula: imaginar cómo un robot podría guiar una visita a un museo y probar si sigue la ruta prevista.",
+          "dato": "8–10 dic",
+          "dato_etiqueta": "fechas de la final internacional",
+          "fuente": "WRO El Salvador · Calendario 2026",
+          "url": "https://www.wroelsalvador.org/temporada-2026/calendario-2026"
         }
       ]
     },
     {
-      "id": "formacion",
-      "nombre": "Formación técnica",
-      "icono": "🎓",
+      "id": "empleo",
+      "nombre": "Empleo y habilidades",
+      "icono": "📊",
       "items": [
         {
-          "icono": "🏭",
-          "titular": "Qué se aprende en Manufactura Inteligente",
-          "resumen": "La ficha del técnico de ITCA-FEPADE incluye automatización de procesos y mantenimiento preventivo y correctivo de maquinaria. Si vos o alguien de tu familia está comparando carreras, revisá el pensum y preguntá qué equipos se usan en las prácticas y cómo se combina el estudio con la experiencia en empresas.",
-          "dato": "Ver pensum",
-          "dato_etiqueta": "automatización y mantenimiento",
-          "fuente": "ITCA-FEPADE · Ficha académica",
-          "url": "https://www.itca.edu.sv/carreras/tecnico-en-ingenieria-de-manufactura-inteligente/"
+          "icono": "💼",
+          "titular": "Qué mide la exposición del empleo a la IA",
+          "resumen": "La UNESCO recoge una estimación de la OIT y el Banco Mundial de 2024: el 32 % del empleo en El Salvador tenía algún grado de exposición potencial a la IA generativa. La cifra mide qué tareas podrían cambiar y no permite saber cuántos puestos se perderán. Para trabajadores y empleadores, un primer paso es identificar una tarea repetitiva y acordar cómo revisar su calidad si se usa IA.",
+          "dato": "32 %",
+          "dato_etiqueta": "exposición potencial estimada en 2024",
+          "fuente": "UNESCO · Perfil de El Salvador",
+          "url": "https://www.unesco.org/ethics-ai/es/elsalvador"
         }
       ]
     }
   ],
-  "nota_editorial": "Confirmá horarios, requisitos y disponibilidad con cada institución."
+  "nota_editorial": "Las fechas corresponden a los calendarios de los organizadores. La cifra de exposición laboral es una estimación de 2024."
 }

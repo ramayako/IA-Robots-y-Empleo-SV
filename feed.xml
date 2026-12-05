@@ -6,7 +6,14 @@
     <description>Noticias breves sobre inteligencia artificial, robótica y empleo en El Salvador.</description>
     <language>es-SV</language>
     <atom:link href="https://ramayako.github.io/IA-Robots-y-Empleo-SV/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 14:03:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:06:24 GMT</lastBuildDate>
+    <item>
+      <title>5 de diciembre de 2026 — DevFest San Salvador pone a prueba los agentes de IA</title>
+      <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-05</link>
+      <guid isPermaLink="false">ia-robots-empleo-sv-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 14:06:24 GMT</pubDate>
+      <description>GDG San Salvador programó para el 5 de diciembre una jornada presencial sobre agentes de IA, evaluación de modelos y procesamiento en el propio dispositivo. El programa incluye ejemplos de coordinación de tareas en soporte técnico y logística.</description>
+    </item>
     <item>
       <title>3 de diciembre de 2026 — Una charla gratuita sobre cómo usar IA en el trabajo</title>
       <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-03</link>
