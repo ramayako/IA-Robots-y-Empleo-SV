@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-07",
+  "fecha_texto": "Lunes, 7 de diciembre de 2026",
+  "actualizado": "7 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "Robótica en San Miguel",
+    "titular": "Un robot de bachillerato gana en la feria Eureka",
+    "resumen": "Estudiantes del Instituto Nacional de San Jorge, en San Miguel, ganaron el primer lugar de su categoría en la feria Eureka con Medicbot. Según elsalvador.com, el prototipo combina sensores inalámbricos y software para reunir mediciones. Su utilidad clínica aún requiere validación.",
+    "para_ti": "Si estudiás electrónica o programación, el proyecto muestra cómo conectar sensores, registrar datos y probar que las mediciones lleguen bien. Las familias pueden usarlo como ejemplo de lo que se aprende en un proyecto de bachillerato.",
+    "fuente": "elsalvador.com · Reportaje del 4 de diciembre",
+    "url": "https://www.elsalvador.com/noticias/nacional/robot-medico-inteligencia-artificial/1307046/2026/",
+    "visual_numero": "1.er lugar",
+    "visual_etiqueta": "en su categoría en Eureka",
+    "visual_extra": "San Miguel",
+    "visual_extra_etiqueta": "Instituto Nacional de San Jorge"
+  },
+  "secciones": [
+    {
+      "id": "habilidades",
+      "nombre": "IA y habilidades prácticas",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "Un reto de 90 minutos para crear una app",
+          "resumen": "Supabase programó en San Salvador un reto presencial para el jueves 10 de diciembre. La dinámica da 90 minutos para construir un prototipo, y el registro requiere aprobación. Si estudiás o trabajás en un negocio, podés llevar una idea pequeña, como un formulario que convierta solicitudes de clientes en una lista de seguimiento.",
+          "dato": "90 min",
+          "dato_etiqueta": "para construir el prototipo",
+          "fuente": "Supabase Community Events · Ficha local en Luma",
+          "url": "https://luma.com/supabase-builder-day-san-salvador"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Empleo y datos",
+      "icono": "📊",
+      "items": [
+        {
+          "icono": "💼",
+          "titular": "Excel y Power BI en un puesto inicial de datos",
+          "resumen": "Un anuncio del 1 de diciembre en Tecoloco para analista de datos junior en San Salvador pide Excel avanzado y Power BI intermedio. Como práctica para tu portafolio, armá un tablero con datos ficticios de ventas y explicá la decisión que ayudaría a tomar. Si contratás, podés adaptar el ejercicio para evaluar habilidades concretas.",
+          "dato": "2 herramientas",
+          "dato_etiqueta": "Excel y Power BI en el anuncio",
+          "fuente": "Tecoloco · Anuncio de analista de datos junior",
+          "url": "https://www.tecoloco.com.sv/1131195/analista-bi.aspx?r=1-job-listing"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "Confirmá el registro de los eventos con sus organizadores. El anuncio laboral ilustra los requisitos de un puesto concreto."
+}
