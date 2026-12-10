@@ -6,7 +6,14 @@
     <description>Noticias breves sobre inteligencia artificial, robótica y empleo en El Salvador.</description>
     <language>es-SV</language>
     <atom:link href="https://ramayako.github.io/IA-Robots-y-Empleo-SV/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 14:03:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:00:18 GMT</lastBuildDate>
+    <item>
+      <title>10 de diciembre de 2026 — Un equipo salvadoreño figura en la final mundial de robótica</title>
+      <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-10</link>
+      <guid isPermaLink="false">ia-robots-empleo-sv-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:18 GMT</pubDate>
+      <description>El programa oficial de la final de la World Robot Olympiad en Puerto Rico incluye al equipo salvadoreño Music Liders en RoboMission Elementary. En esa categoría, el robot debe completar misiones por sí solo. La final está programada del 8 al 10 de diciembre.</description>
+    </item>
     <item>
       <title>7 de diciembre de 2026 — Un robot de bachillerato gana en la feria Eureka</title>
       <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-07</link>

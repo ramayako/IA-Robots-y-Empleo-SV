@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-10",
+  "fecha_texto": "Jueves, 10 de diciembre de 2026",
+  "actualizado": "10 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "Robótica escolar",
+    "titular": "Un equipo salvadoreño figura en la final mundial de robótica",
+    "resumen": "El programa oficial de la final de la World Robot Olympiad en Puerto Rico incluye al equipo salvadoreño Music Liders en RoboMission Elementary. En esa categoría, el robot debe completar misiones por sí solo. La final está programada del 8 al 10 de diciembre.",
+    "para_ti": "Si estudiás o acompañás a un equipo escolar, probá un reto sencillo: que el robot llegue a una marca desde dos puntos de partida. Anotá qué cambió en el recorrido y ajustá el programa.",
+    "fuente": "World Robot Olympiad · Programa oficial y lista de equipos",
+    "url": "https://www.wro2026.org/docs/wro2026-booklet-2026-12-07.pdf#page=35",
+    "visual_numero": "8–10 dic",
+    "visual_etiqueta": "final en Puerto Rico",
+    "visual_extra": "Music Liders",
+    "visual_extra_etiqueta": "equipo de El Salvador"
+  },
+  "secciones": [
+    {
+      "id": "empleo",
+      "nombre": "Empleo y automatización",
+      "icono": "🏭",
+      "items": [
+        {
+          "icono": "🛠️",
+          "titular": "Qué pide un puesto de automatización en Nejapa",
+          "resumen": "Un anuncio de Super Repuestos en Tecoloco describe tareas de mantenimiento, diagnóstico de fallas y uso de sensores y controladores programables (PLC). Si trabajás en mantenimiento o estás estudiando mecatrónica, practicá cómo identificar una falla simulada y documentar la solución. Un empleador puede usar ese mismo ejercicio para evaluar a su equipo.",
+          "dato": "PLC",
+          "dato_etiqueta": "una habilidad que pide el anuncio",
+          "fuente": "Super Repuestos · Anuncio en Tecoloco",
+          "url": "https://www.tecoloco.com.sv/1123123/supervisor-de-mantenimiento.aspx?source=mobile_app"
+        }
+      ]
+    },
+    {
+      "id": "habilidades",
+      "nombre": "IA en el trabajo",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🧠",
+          "titular": "Cómo coordinar un equipo que usa IA",
+          "resumen": "Keiser University El Salvador programó para el 10 de diciembre, a las 6:30 p. m., una charla virtual gratuita sobre estrategia y liderazgo en equipos que trabajan con IA. Si coordinás un equipo, llevá un caso concreto: quién prepara un borrador con IA, quién comprueba las fuentes y quién aprueba la versión final.",
+          "dato": "6:30 p. m.",
+          "dato_etiqueta": "hora de El Salvador · en línea",
+          "fuente": "Keiser University El Salvador · Keiser Talks",
+          "url": "https://keiseruniversity.edu.sv/charlas/"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "El programa de robótica identifica a los equipos inscritos. Confirmá los detalles de la charla con su organizador."
+}
