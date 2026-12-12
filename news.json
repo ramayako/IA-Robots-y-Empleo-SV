@@ -1,22 +1,38 @@
 {
-  "fecha": "2026-12-10",
-  "fecha_texto": "Jueves, 10 de diciembre de 2026",
-  "actualizado": "10 dic 2026",
+  "fecha": "2026-12-12",
+  "fecha_texto": "Sábado, 12 de diciembre de 2026",
+  "actualizado": "12 dic 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
     "etiqueta": "Robótica escolar",
-    "titular": "Un equipo salvadoreño figura en la final mundial de robótica",
-    "resumen": "El programa oficial de la final de la World Robot Olympiad en Puerto Rico incluye al equipo salvadoreño Music Liders en RoboMission Elementary. En esa categoría, el robot debe completar misiones por sí solo. La final está programada del 8 al 10 de diciembre.",
-    "para_ti": "Si estudiás o acompañás a un equipo escolar, probá un reto sencillo: que el robot llegue a una marca desde dos puntos de partida. Anotá qué cambió en el recorrido y ajustá el programa.",
-    "fuente": "World Robot Olympiad · Programa oficial y lista de equipos",
-    "url": "https://www.wro2026.org/docs/wro2026-booklet-2026-12-07.pdf#page=35",
-    "visual_numero": "8–10 dic",
-    "visual_etiqueta": "final en Puerto Rico",
-    "visual_extra": "Music Liders",
+    "titular": "El Salvador gana con un robot que enseña bailes tradicionales",
+    "resumen": "B’aax Dance, de Highlands International School San Salvador, obtuvo el primer lugar en Future Innovators Senior en la Olimpiada Mundial de Robótica en Puerto Rico. Su plataforma robótica está diseñada para enseñar bailes tradicionales salvadoreños mediante el movimiento.",
+    "para_ti": "Si estudiás o acompañás a un equipo escolar, elegí un paso de baile y convertí sus movimientos en instrucciones. Probá si otra persona logra seguirlas. Es una forma de practicar programación y diseño con algo que tu familia conoce.",
+    "fuente": "El Nuevo Día · Cobertura de la final",
+    "url": "https://www.elnuevodia.com/noticias/el-nuevo-dia-educador/notas/puerto-rico-premia-a-los-nuevos-campeones-de-la-olimpiada-mundial-de-robotica/",
+    "visual_numero": "1.er lugar",
+    "visual_etiqueta": "Future Innovators Senior",
+    "visual_extra": "B’aax Dance",
     "visual_extra_etiqueta": "equipo de El Salvador"
   },
   "secciones": [
+    {
+      "id": "habilidades",
+      "nombre": "IA práctica",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "Un taller de agentes de IA en Santa Tecla",
+          "resumen": "SivarForce anunció un taller gratuito para crear un primer agente con Salesforce Agentforce, el sábado 12 de diciembre de 9 a 11 a. m. en el campus de Junior Achievement. Si estudiás o atendés clientes, pensá en una consulta frecuente, como el horario de un negocio, y definí cuándo debería intervenir una persona.",
+          "dato": "9–11 a. m.",
+          "dato_etiqueta": "12 dic · taller presencial",
+          "fuente": "SivarForce · Anuncio del taller",
+          "url": "https://es.linkedin.com/posts/sivarforce_sivarforce-sivarforcechapter8-agenticai-activity-7536193002801704961-q4DP"
+        }
+      ]
+    },
     {
       "id": "empleo",
       "nombre": "Empleo y automatización",
@@ -24,31 +40,15 @@
       "items": [
         {
           "icono": "🛠️",
-          "titular": "Qué pide un puesto de automatización en Nejapa",
-          "resumen": "Un anuncio de Super Repuestos en Tecoloco describe tareas de mantenimiento, diagnóstico de fallas y uso de sensores y controladores programables (PLC). Si trabajás en mantenimiento o estás estudiando mecatrónica, practicá cómo identificar una falla simulada y documentar la solución. Un empleador puede usar ese mismo ejercicio para evaluar a su equipo.",
-          "dato": "PLC",
-          "dato_etiqueta": "una habilidad que pide el anuncio",
-          "fuente": "Super Repuestos · Anuncio en Tecoloco",
-          "url": "https://www.tecoloco.com.sv/1123123/supervisor-de-mantenimiento.aspx?source=mobile_app"
-        }
-      ]
-    },
-    {
-      "id": "habilidades",
-      "nombre": "IA en el trabajo",
-      "icono": "💻",
-      "items": [
-        {
-          "icono": "🧠",
-          "titular": "Cómo coordinar un equipo que usa IA",
-          "resumen": "Keiser University El Salvador programó para el 10 de diciembre, a las 6:30 p. m., una charla virtual gratuita sobre estrategia y liderazgo en equipos que trabajan con IA. Si coordinás un equipo, llevá un caso concreto: quién prepara un borrador con IA, quién comprueba las fuentes y quién aprueba la versión final.",
-          "dato": "6:30 p. m.",
-          "dato_etiqueta": "hora de El Salvador · en línea",
-          "fuente": "Keiser University El Salvador · Keiser Talks",
-          "url": "https://keiseruniversity.edu.sv/charlas/"
+          "titular": "Qué hace un ingeniero de proyectos de robótica",
+          "resumen": "Un anuncio industrial de La Libertad en Tecoloco describe un puesto que combina automatización, robótica y herramientas de IA. Pide formación en ingeniería afín y experiencia industrial. Si buscás avanzar hacia ese tipo de puesto o contratás personal técnico, usá un caso práctico: explicar qué proceso automatizarías y cómo medirías el resultado.",
+          "dato": "La Libertad",
+          "dato_etiqueta": "ubicación del anuncio",
+          "fuente": "Tecoloco · Anuncio de ingeniería de proyectos",
+          "url": "https://www.tecoloco.com.sv/1124254/ingeniero-de-automatizacion.aspx?r=3-job-listing&source=mobile_app"
         }
       ]
     }
   ],
-  "nota_editorial": "El programa de robótica identifica a los equipos inscritos. Confirmá los detalles de la charla con su organizador."
+  "nota_editorial": "Confirmá los cupos del taller con el organizador. El anuncio laboral ilustra los requisitos de un puesto concreto."
 }
