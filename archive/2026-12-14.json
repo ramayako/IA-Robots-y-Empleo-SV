@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-14",
+  "fecha_texto": "Lunes, 14 de diciembre de 2026",
+  "actualizado": "14 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 4,
+  "portada": {
+    "etiqueta": "Tecnología para negocios",
+    "titular": "TechLab acerca la automatización a pequeños negocios",
+    "resumen": "TechLab abrió el 9 de diciembre en Flor Blanca, San Salvador. El centro combina espacios de trabajo compartido con demostraciones de tecnología y prevé talleres sobre inteligencia artificial, robótica y comercio digital.",
+    "para_ti": "Si trabajás en un negocio familiar o estudiás cómo mejorar procesos, llevá un problema concreto, como registrar pedidos duplicados. Preguntá qué herramienta podrías probar y cómo medir si reduce los errores.",
+    "fuente": "elsalvador.com · Reportaje sobre TechLab",
+    "url": "https://www.elsalvador.com/dinero-y-negocios/voces-de-emprendimiento/-gobierno-inaugura-techlab-el-salvador-que-ofrece/1308014/2026/",
+    "visual_numero": "9 dic",
+    "visual_etiqueta": "fecha de apertura",
+    "visual_extra": "Flor Blanca",
+    "visual_extra_etiqueta": "San Salvador"
+  },
+  "secciones": [
+    {
+      "id": "habilidades",
+      "nombre": "Formación práctica",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "FEPADE programa cursos virtuales de Excel e IA",
+          "resumen": "FEPADE anunció el inicio de cursos virtuales de Excel intermedio y avanzado, Gemini para el trabajo y Microsoft Copilot el 14 de diciembre, con financiamiento del INCAF. Si estudiás o preparás reportes en el trabajo, practicá con datos ficticios y compará los totales que te da la IA con los de la hoja de cálculo.",
+          "dato": "14 dic",
+          "dato_etiqueta": "inicio anunciado · formación gratuita",
+          "fuente": "FEPADE · Anuncio de formación",
+          "url": "https://es.linkedin.com/posts/fepadesv_formaci%C3%B3n-fepade-incaf-activity-7531030973870845952-wvcj"
+        }
+      ]
+    },
+    {
+      "id": "automatizacion",
+      "nombre": "IA aplicada",
+      "icono": "🤖",
+      "items": [
+        {
+          "icono": "☕",
+          "titular": "Un asistente de WhatsApp para caficultores",
+          "resumen": "Una convocatoria de consultoría del Ministerio de Agricultura y Ganadería contempla probar un asistente de IA por WhatsApp y capacitar a personal técnico. El piloto está previsto para 500 productores. Para las familias caficultoras, el proyecto plantea un canal de consulta desde el teléfono que aún debe probarse en campo.",
+          "dato": "500",
+          "dato_etiqueta": "productores previstos para el piloto",
+          "fuente": "São Paulo Negócios · Ficha de la convocatoria",
+          "url": "https://conectaspnegocios.com/es/d/oportunidades-en-el-mundo/servicios-de-consultoria-para-el-desarrollo-pruebas-e-implementacion-del-asistente-conversaci-602503"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Empleo y experiencia",
+      "icono": "💼",
+      "items": [
+        {
+          "icono": "📊",
+          "titular": "Qué pide una pasantía de tecnología en San Salvador",
+          "resumen": "Un anuncio de COOPHEL ASEI describe una pasantía en su laboratorio de innovación para estudiantes de cuarto o quinto año de Sistemas, Informática o carreras afines. Si buscás tu primera práctica, prepará un ejemplo breve de un problema que resolviste con una herramienta digital. Si contratás, ese ejemplo puede orientar la entrevista.",
+          "dato": "4.º o 5.º año",
+          "dato_etiqueta": "perfil académico del anuncio",
+          "fuente": "COOPHEL ASEI · Anuncio en Tecoloco",
+          "url": "https://www.tecoloco.com.sv/1126368/ingeniero-en-sistemas.aspx?source=mobile_app"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "Confirmá fechas y cupos con cada entidad. El piloto para caficultores corresponde a un proyecto previsto y la pasantía ilustra un perfil concreto."
+}
