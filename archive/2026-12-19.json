@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-19",
+  "fecha_texto": "Sábado, 19 de diciembre de 2026",
+  "actualizado": "19 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "Formación técnica",
+    "titular": "Mecatrónica con práctica en empresas",
+    "resumen": "La oferta 2027 del Instituto RETOS, en Ciudad Arce, incluye el Técnico Superior en Mecatrónica. El programa presencial combina formación en aula y práctica en empresas, con contenidos de mantenimiento y control de líneas automatizadas.",
+    "para_ti": "Si vas saliendo de bachillerato, revisá el plan de estudios y confirmá la jornada y el transporte con tu familia. Si dirigís un taller o una planta, la práctica puede empezar con una tarea supervisada, como documentar una falla.",
+    "fuente": "Instituto RETOS · Técnico Superior en Mecatrónica",
+    "url": "https://retos.edu.sv/tecnico-superior-en-mecatronica/",
+    "visual_numero": "2027",
+    "visual_etiqueta": "oferta académica",
+    "visual_extra": "Ciudad Arce",
+    "visual_extra_etiqueta": "La Libertad"
+  },
+  "secciones": [
+    {
+      "id": "empleo",
+      "nombre": "Empleo y habilidades",
+      "icono": "💼",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "Qué hace un técnico de automatización",
+          "resumen": "Un anuncio del 15 de diciembre en La Libertad describe tres tareas en líneas de envasado: diagnosticar fallas, probar equipos y registrar intervenciones. Si estudiás o trabajás en mantenimiento, armá una ficha con el síntoma, la prueba y el resultado. Si contratás, esa ficha sirve como ejercicio de entrevista.",
+          "dato": "3 tareas",
+          "dato_etiqueta": "diagnosticar, probar y documentar",
+          "fuente": "Tecoloco · Ejemplo de perfil técnico",
+          "url": "https://www.tecoloco.com.sv/1134844/asistente-de-mantenimiento.aspx?r=3-job-listing&source=mobile_app"
+        }
+      ]
+    },
+    {
+      "id": "habilidades",
+      "nombre": "IA en el trabajo",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🤖",
+          "titular": "Cómo revisar las respuestas de un bot",
+          "resumen": "La guía del NIST propone comparar las respuestas de la IA con información verificada y definir quién las revisa. Si atendés clientes en un negocio familiar, probá el bot con preguntas sobre horarios, precios y devoluciones. Compará las respuestas con el catálogo y asigná a alguien para corregir los errores antes de usarlo con clientes.",
+          "dato": "3 pruebas",
+          "dato_etiqueta": "horarios, precios y devoluciones",
+          "fuente": "NIST · Guía de riesgos de IA generativa",
+          "url": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=30"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "El anuncio laboral se presenta como ejemplo de tareas. Las pruebas con el bot son un ejercicio práctico para negocios locales."
+}

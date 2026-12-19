@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-17",
-  "fecha_texto": "Jueves, 17 de diciembre de 2026",
-  "actualizado": "17 dic 2026",
+  "fecha": "2026-12-19",
+  "fecha_texto": "Sábado, 19 de diciembre de 2026",
+  "actualizado": "19 dic 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
-    "etiqueta": "Robótica y formación",
-    "titular": "Tres clubes de robótica e IA arrancan en enero",
-    "resumen": "STEAM Robotics Academy anunció tres clubes en San Salvador para el 9 de enero de 2027. Hay una opción de robótica, otra de inteligencia artificial y una que combina IA con dispositivos físicos.",
-    "para_ti": "Si estudiás o buscás una actividad para tu familia, preguntá por la clase de prueba y el nivel recomendado. Un primer reto es probar un sensor, registrar cuándo falla y explicar qué cambiaste.",
-    "fuente": "STEAM Robotics Academy · Clubes 2027",
-    "url": "https://steamroboticsacademy.com/es/clubes-2027/",
-    "visual_numero": "9 ene",
-    "visual_etiqueta": "inicio anunciado · 2027",
-    "visual_extra": "3 clubes",
-    "visual_extra_etiqueta": "San Salvador"
+    "etiqueta": "Formación técnica",
+    "titular": "Mecatrónica con práctica en empresas",
+    "resumen": "La oferta 2027 del Instituto RETOS, en Ciudad Arce, incluye el Técnico Superior en Mecatrónica. El programa presencial combina formación en aula y práctica en empresas, con contenidos de mantenimiento y control de líneas automatizadas.",
+    "para_ti": "Si vas saliendo de bachillerato, revisá el plan de estudios y confirmá la jornada y el transporte con tu familia. Si dirigís un taller o una planta, la práctica puede empezar con una tarea supervisada, como documentar una falla.",
+    "fuente": "Instituto RETOS · Técnico Superior en Mecatrónica",
+    "url": "https://retos.edu.sv/tecnico-superior-en-mecatronica/",
+    "visual_numero": "2027",
+    "visual_etiqueta": "oferta académica",
+    "visual_extra": "Ciudad Arce",
+    "visual_extra_etiqueta": "La Libertad"
   },
   "secciones": [
     {
@@ -23,32 +23,32 @@
       "icono": "💼",
       "items": [
         {
-          "icono": "💻",
-          "titular": "Un perfil de IA que también pide enseñar",
-          "resumen": "Un anuncio del 16 de diciembre en San Salvador combina automatizar reportes e impartir talleres. Para tu portafolio, automatizá un reporte con datos ficticios y grabá una explicación de cómo revisaste el resultado. Si contratás, usá esa misma prueba para evaluar ambas habilidades.",
-          "dato": "2 tareas",
-          "dato_etiqueta": "automatizar y enseñar · ejemplo de un anuncio",
-          "fuente": "Contactos y Oportunidades · Anuncio en Mipleo",
-          "url": "https://sv.mipleo.com/ofertas-de-trabajo/oferta-de-trabajo-en-san-salvador/especialista-en-inteligencia-artificial-322030.html"
+          "icono": "🧰",
+          "titular": "Qué hace un técnico de automatización",
+          "resumen": "Un anuncio del 15 de diciembre en La Libertad describe tres tareas en líneas de envasado: diagnosticar fallas, probar equipos y registrar intervenciones. Si estudiás o trabajás en mantenimiento, armá una ficha con el síntoma, la prueba y el resultado. Si contratás, esa ficha sirve como ejercicio de entrevista.",
+          "dato": "3 tareas",
+          "dato_etiqueta": "diagnosticar, probar y documentar",
+          "fuente": "Tecoloco · Ejemplo de perfil técnico",
+          "url": "https://www.tecoloco.com.sv/1134844/asistente-de-mantenimiento.aspx?r=3-job-listing&source=mobile_app"
         }
       ]
     },
     {
-      "id": "automatizacion",
-      "nombre": "IA aplicada",
-      "icono": "🤖",
+      "id": "habilidades",
+      "nombre": "IA en el trabajo",
+      "icono": "💻",
       "items": [
         {
-          "icono": "⚡",
-          "titular": "Datos para anticipar fallas eléctricas",
-          "resumen": "ADELAT programó para el 17 de diciembre la presentación de un estudio regional sobre IA y datos en la distribución eléctrica. Para quienes estudian o trabajan en mantenimiento en El Salvador, una práctica es registrar hora, equipo y duración de cada falla para detectar patrones que afectan a hogares y negocios.",
-          "dato": "3 datos",
-          "dato_etiqueta": "hora, equipo y duración · ejercicio práctico",
-          "fuente": "ADELAT · Anuncio del estudio regional",
-          "url": "https://es.linkedin.com/posts/adelatoficial_%C3%BAltimo-webinar-2026-te-invitamos-a-sumarte-activity-7534659352016896001-Jidi"
+          "icono": "🤖",
+          "titular": "Cómo revisar las respuestas de un bot",
+          "resumen": "La guía del NIST propone comparar las respuestas de la IA con información verificada y definir quién las revisa. Si atendés clientes en un negocio familiar, probá el bot con preguntas sobre horarios, precios y devoluciones. Compará las respuestas con el catálogo y asigná a alguien para corregir los errores antes de usarlo con clientes.",
+          "dato": "3 pruebas",
+          "dato_etiqueta": "horarios, precios y devoluciones",
+          "fuente": "NIST · Guía de riesgos de IA generativa",
+          "url": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=30"
         }
       ]
     }
   ],
-  "nota_editorial": "Las fechas de formación corresponden a los anuncios de sus organizadores. El perfil laboral se incluye como ejemplo de habilidades."
+  "nota_editorial": "El anuncio laboral se presenta como ejemplo de tareas. Las pruebas con el bot son un ejercicio práctico para negocios locales."
 }
