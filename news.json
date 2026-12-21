@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-19",
-  "fecha_texto": "Sábado, 19 de diciembre de 2026",
-  "actualizado": "19 dic 2026",
+  "fecha": "2026-12-21",
+  "fecha_texto": "Lunes, 21 de diciembre de 2026",
+  "actualizado": "21 dic 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
-    "etiqueta": "Formación técnica",
-    "titular": "Mecatrónica con práctica en empresas",
-    "resumen": "La oferta 2027 del Instituto RETOS, en Ciudad Arce, incluye el Técnico Superior en Mecatrónica. El programa presencial combina formación en aula y práctica en empresas, con contenidos de mantenimiento y control de líneas automatizadas.",
-    "para_ti": "Si vas saliendo de bachillerato, revisá el plan de estudios y confirmá la jornada y el transporte con tu familia. Si dirigís un taller o una planta, la práctica puede empezar con una tarea supervisada, como documentar una falla.",
-    "fuente": "Instituto RETOS · Técnico Superior en Mecatrónica",
-    "url": "https://retos.edu.sv/tecnico-superior-en-mecatronica/",
-    "visual_numero": "2027",
-    "visual_etiqueta": "oferta académica",
-    "visual_extra": "Ciudad Arce",
-    "visual_extra_etiqueta": "La Libertad"
+    "etiqueta": "Robótica y educación",
+    "titular": "Qué se estudia en Ingeniería de IA y Robótica",
+    "resumen": "La Universidad Francisco Gavidia ofrece en San Salvador una ingeniería semipresencial de cinco años. El plan reúne programación, electrónica, visión artificial y diseño de prototipos con sensores.",
+    "para_ti": "Si estudiás o trabajás y considerás esta carrera, preguntá qué laboratorios requieren asistencia. Así podés calcular con tu familia los traslados, el horario y el costo del próximo ciclo.",
+    "fuente": "Universidad Francisco Gavidia · Ficha de la carrera",
+    "url": "https://ufg.edu.sv/carreras/ingenieria-en-inteligencia-artificial-y-robotica",
+    "visual_numero": "5 años",
+    "visual_etiqueta": "duración del plan",
+    "visual_extra": "Semipresencial",
+    "visual_extra_etiqueta": "San Salvador"
   },
   "secciones": [
     {
@@ -23,32 +23,32 @@
       "icono": "💼",
       "items": [
         {
-          "icono": "🧰",
-          "titular": "Qué hace un técnico de automatización",
-          "resumen": "Un anuncio del 15 de diciembre en La Libertad describe tres tareas en líneas de envasado: diagnosticar fallas, probar equipos y registrar intervenciones. Si estudiás o trabajás en mantenimiento, armá una ficha con el síntoma, la prueba y el resultado. Si contratás, esa ficha sirve como ejercicio de entrevista.",
-          "dato": "3 tareas",
-          "dato_etiqueta": "diagnosticar, probar y documentar",
-          "fuente": "Tecoloco · Ejemplo de perfil técnico",
-          "url": "https://www.tecoloco.com.sv/1134844/asistente-de-mantenimiento.aspx?r=3-job-listing&source=mobile_app"
+          "icono": "📊",
+          "titular": "El trabajo detrás de un tablero de datos",
+          "resumen": "Un anuncio de analista júnior en San Salvador describe cómo combinar y depurar fuentes, actualizar tableros en Power BI y preparar reportes. Si buscás tu primer puesto, prepará un ejemplo con dos hojas de ventas ficticias y mostrá cómo comprobaste el total. Si contratás, pedí que la persona explique esa comprobación.",
+          "dato": "2 hojas",
+          "dato_etiqueta": "ejercicio de portafolio con datos ficticios",
+          "fuente": "Tecoloco · Ejemplo de perfil de analista de datos",
+          "url": "https://www.tecoloco.com.sv/1131195/analista-bi.aspx?r=1-job-listing"
         }
       ]
     },
     {
-      "id": "habilidades",
-      "nombre": "IA en el trabajo",
+      "id": "automatizacion",
+      "nombre": "Tecnología en pequeños negocios",
       "icono": "💻",
       "items": [
         {
-          "icono": "🤖",
-          "titular": "Cómo revisar las respuestas de un bot",
-          "resumen": "La guía del NIST propone comparar las respuestas de la IA con información verificada y definir quién las revisa. Si atendés clientes en un negocio familiar, probá el bot con preguntas sobre horarios, precios y devoluciones. Compará las respuestas con el catálogo y asigná a alguien para corregir los errores antes de usarlo con clientes.",
-          "dato": "3 pruebas",
-          "dato_etiqueta": "horarios, precios y devoluciones",
-          "fuente": "NIST · Guía de riesgos de IA generativa",
-          "url": "https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf#page=30"
+          "icono": "🧰",
+          "titular": "Una incubadora para probar ideas de negocio",
+          "resumen": "IncubaTech SV contempla acompañar desde TechLab en San Salvador a personas que todavía están validando una idea. Si tu familia lleva pedidos a mano y querés automatizarlos, hablá primero con quienes los registran y probá un prototipo sencillo para medir si reduce los duplicados.",
+          "dato": "1 prueba",
+          "dato_etiqueta": "medí los pedidos duplicados antes y después",
+          "fuente": "Estrategia & Negocios · Programa IncubaTech SV",
+          "url": "https://www.revistaeyn.com/empresasymanagement/de-que-va-techlab-el-modelo-de-el-salvador-para-impulsar-a-emprendedores-GK32926635"
         }
       ]
     }
   ],
-  "nota_editorial": "El anuncio laboral se presenta como ejemplo de tareas. Las pruebas con el bot son un ejercicio práctico para negocios locales."
+  "nota_editorial": "El anuncio de empleo ilustra tareas de un puesto. Consultá con la universidad los horarios y aranceles del próximo ciclo."
 }
