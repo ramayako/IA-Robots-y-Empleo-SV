@@ -6,7 +6,14 @@
     <description>Noticias breves sobre inteligencia artificial, robótica y empleo en El Salvador.</description>
     <language>es-SV</language>
     <atom:link href="https://ramayako.github.io/IA-Robots-y-Empleo-SV/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 14:01:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:04:19 GMT</lastBuildDate>
+    <item>
+      <title>24 de diciembre de 2026 — Deploy prepara su primera generación</title>
+      <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-24</link>
+      <guid isPermaLink="false">ia-robots-empleo-sv-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 14:04:19 GMT</pubDate>
+      <description>Diario El Mundo reportó que Google Cloud y Key Institute se incorporaron a Deploy, una aceleradora de IA y robótica en San Salvador. El programa prevé iniciar actividades con su primera generación en febrero de 2027.</description>
+    </item>
     <item>
       <title>21 de diciembre de 2026 — Qué se estudia en Ingeniería de IA y Robótica</title>
       <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-21</link>

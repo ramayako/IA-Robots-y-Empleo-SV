@@ -1,54 +1,54 @@
 {
-  "fecha": "2026-12-21",
-  "fecha_texto": "Lunes, 21 de diciembre de 2026",
-  "actualizado": "21 dic 2026",
+  "fecha": "2026-12-24",
+  "fecha_texto": "Jueves, 24 de diciembre de 2026",
+  "actualizado": "24 dic 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
-    "etiqueta": "Robótica y educación",
-    "titular": "Qué se estudia en Ingeniería de IA y Robótica",
-    "resumen": "La Universidad Francisco Gavidia ofrece en San Salvador una ingeniería semipresencial de cinco años. El plan reúne programación, electrónica, visión artificial y diseño de prototipos con sensores.",
-    "para_ti": "Si estudiás o trabajás y considerás esta carrera, preguntá qué laboratorios requieren asistencia. Así podés calcular con tu familia los traslados, el horario y el costo del próximo ciclo.",
-    "fuente": "Universidad Francisco Gavidia · Ficha de la carrera",
-    "url": "https://ufg.edu.sv/carreras/ingenieria-en-inteligencia-artificial-y-robotica",
-    "visual_numero": "5 años",
-    "visual_etiqueta": "duración del plan",
-    "visual_extra": "Semipresencial",
+    "etiqueta": "IA y robótica aplicada",
+    "titular": "Deploy prepara su primera generación",
+    "resumen": "Diario El Mundo reportó que Google Cloud y Key Institute se incorporaron a Deploy, una aceleradora de IA y robótica en San Salvador. El programa prevé iniciar actividades con su primera generación en febrero de 2027.",
+    "para_ti": "Si trabajás o estudiás en un equipo técnico, prepará una demostración que muestre qué problema resuelve tu prototipo y cómo lo probaste. Si dirigís una pyme, ese mismo criterio ayuda a evaluar una propuesta antes de invertir.",
+    "fuente": "Diario El Mundo · Programa Deploy",
+    "url": "https://diario.elmundo.sv/inteligencia-artificial/google-cloud-y-tether-se-suman-a-programa-salvadoreno-de-aceleracion-de-empresas-emergentes-de-ia",
+    "visual_numero": "Feb 2027",
+    "visual_etiqueta": "inicio previsto",
+    "visual_extra": "IA + robótica",
     "visual_extra_etiqueta": "San Salvador"
   },
   "secciones": [
     {
-      "id": "empleo",
-      "nombre": "Empleo y habilidades",
-      "icono": "💼",
-      "items": [
-        {
-          "icono": "📊",
-          "titular": "El trabajo detrás de un tablero de datos",
-          "resumen": "Un anuncio de analista júnior en San Salvador describe cómo combinar y depurar fuentes, actualizar tableros en Power BI y preparar reportes. Si buscás tu primer puesto, prepará un ejemplo con dos hojas de ventas ficticias y mostrá cómo comprobaste el total. Si contratás, pedí que la persona explique esa comprobación.",
-          "dato": "2 hojas",
-          "dato_etiqueta": "ejercicio de portafolio con datos ficticios",
-          "fuente": "Tecoloco · Ejemplo de perfil de analista de datos",
-          "url": "https://www.tecoloco.com.sv/1131195/analista-bi.aspx?r=1-job-listing"
-        }
-      ]
-    },
-    {
-      "id": "automatizacion",
-      "nombre": "Tecnología en pequeños negocios",
+      "id": "habilidades",
+      "nombre": "Formación y automatización",
       "icono": "💻",
       "items": [
         {
           "icono": "🧰",
-          "titular": "Una incubadora para probar ideas de negocio",
-          "resumen": "IncubaTech SV contempla acompañar desde TechLab en San Salvador a personas que todavía están validando una idea. Si tu familia lleva pedidos a mano y querés automatizarlos, hablá primero con quienes los registran y probá un prototipo sencillo para medir si reduce los duplicados.",
-          "dato": "1 prueba",
-          "dato_etiqueta": "medí los pedidos duplicados antes y después",
-          "fuente": "Estrategia & Negocios · Programa IncubaTech SV",
-          "url": "https://www.revistaeyn.com/empresasymanagement/de-que-va-techlab-el-modelo-de-el-salvador-para-impulsar-a-emprendedores-GK32926635"
+          "titular": "Formación remota en Salesforce",
+          "resumen": "Fundación Caprile gestiona un programa remoto y gratuito orientado a la certificación Platform App Builder para salvadoreños residentes en el país. Si estudiás o trabajás en TI, una práctica es configurar un aviso cuando quede pendiente un seguimiento a un cliente ficticio. Si tenés un negocio familiar, ese ejemplo ayuda a decidir qué recordatorios conviene automatizar.",
+          "dato": "En línea",
+          "dato_etiqueta": "consultá fechas y requisitos con la fundación",
+          "fuente": "Silverline Central America · Patrocinador del programa",
+          "url": "https://silverlinecentralamerica.com/boot-camp/"
+        }
+      ]
+    },
+    {
+      "id": "ia_aplicada",
+      "nombre": "IA en el campo",
+      "icono": "🌱",
+      "items": [
+        {
+          "icono": "🌦️",
+          "titular": "Pronósticos con IA para zonas agrícolas",
+          "resumen": "Earth-2 El Salvador combina datos de estaciones del MARN con simulaciones y modelos de IA para desarrollar pronósticos locales. Para las familias que cultivan y quienes coordinan cuadrillas, una previsión por zona podría ayudar a planificar la cosecha. La fecha de acceso público sigue por confirmarse.",
+          "dato": "En desarrollo",
+          "dato_etiqueta": "pronóstico para zonas específicas",
+          "fuente": "El Diario de Hoy · Earth-2 El Salvador",
+          "url": "https://www.elsalvador.com/noticias/nacional/inteligencia-artificial-pronostico-meteorologico/1306804/2026/"
         }
       ]
     }
   ],
-  "nota_editorial": "El anuncio de empleo ilustra tareas de un puesto. Consultá con la universidad los horarios y aranceles del próximo ciclo."
+  "nota_editorial": "Las fechas previstas corresponden a los anuncios disponibles. Los ejercicios son ejemplos para aplicar las habilidades en El Salvador."
 }

@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-24",
+  "fecha_texto": "Jueves, 24 de diciembre de 2026",
+  "actualizado": "24 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "IA y robótica aplicada",
+    "titular": "Deploy prepara su primera generación",
+    "resumen": "Diario El Mundo reportó que Google Cloud y Key Institute se incorporaron a Deploy, una aceleradora de IA y robótica en San Salvador. El programa prevé iniciar actividades con su primera generación en febrero de 2027.",
+    "para_ti": "Si trabajás o estudiás en un equipo técnico, prepará una demostración que muestre qué problema resuelve tu prototipo y cómo lo probaste. Si dirigís una pyme, ese mismo criterio ayuda a evaluar una propuesta antes de invertir.",
+    "fuente": "Diario El Mundo · Programa Deploy",
+    "url": "https://diario.elmundo.sv/inteligencia-artificial/google-cloud-y-tether-se-suman-a-programa-salvadoreno-de-aceleracion-de-empresas-emergentes-de-ia",
+    "visual_numero": "Feb 2027",
+    "visual_etiqueta": "inicio previsto",
+    "visual_extra": "IA + robótica",
+    "visual_extra_etiqueta": "San Salvador"
+  },
+  "secciones": [
+    {
+      "id": "habilidades",
+      "nombre": "Formación y automatización",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "Formación remota en Salesforce",
+          "resumen": "Fundación Caprile gestiona un programa remoto y gratuito orientado a la certificación Platform App Builder para salvadoreños residentes en el país. Si estudiás o trabajás en TI, una práctica es configurar un aviso cuando quede pendiente un seguimiento a un cliente ficticio. Si tenés un negocio familiar, ese ejemplo ayuda a decidir qué recordatorios conviene automatizar.",
+          "dato": "En línea",
+          "dato_etiqueta": "consultá fechas y requisitos con la fundación",
+          "fuente": "Silverline Central America · Patrocinador del programa",
+          "url": "https://silverlinecentralamerica.com/boot-camp/"
+        }
+      ]
+    },
+    {
+      "id": "ia_aplicada",
+      "nombre": "IA en el campo",
+      "icono": "🌱",
+      "items": [
+        {
+          "icono": "🌦️",
+          "titular": "Pronósticos con IA para zonas agrícolas",
+          "resumen": "Earth-2 El Salvador combina datos de estaciones del MARN con simulaciones y modelos de IA para desarrollar pronósticos locales. Para las familias que cultivan y quienes coordinan cuadrillas, una previsión por zona podría ayudar a planificar la cosecha. La fecha de acceso público sigue por confirmarse.",
+          "dato": "En desarrollo",
+          "dato_etiqueta": "pronóstico para zonas específicas",
+          "fuente": "El Diario de Hoy · Earth-2 El Salvador",
+          "url": "https://www.elsalvador.com/noticias/nacional/inteligencia-artificial-pronostico-meteorologico/1306804/2026/"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "Las fechas previstas corresponden a los anuncios disponibles. Los ejercicios son ejemplos para aplicar las habilidades en El Salvador."
+}
