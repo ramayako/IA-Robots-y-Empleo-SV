@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-26",
+  "fecha_texto": "Sábado, 26 de diciembre de 2026",
+  "actualizado": "26 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "IA y formación",
+    "titular": "Un taller para prototipar con IA",
+    "resumen": "ISEADE–FEPADE programó para el 28 de enero de 2027 un taller presencial en Antiguo Cuscatlán. Los equipos usarán Lovable para crear y probar prototipos sin escribir código. El programa pide título universitario.",
+    "para_ti": "Si trabajás en una pyme o ayudás en un negocio familiar, elegí una tarea concreta, como reservar citas. Probá una sola pantalla con datos ficticios y observá si otra persona logra completar la reserva.",
+    "fuente": "ISEADE–FEPADE · Ficha del Executive Lab",
+    "url": "https://iseade.edu.sv/%20executive-lab-creacion-de-prototipos-digitales-con-ia-sin-programacion-noviembre-2026-2/",
+    "visual_numero": "28 ene",
+    "visual_etiqueta": "inicio anunciado · 2027",
+    "visual_extra": "3 sesiones",
+    "visual_extra_etiqueta": "Antiguo Cuscatlán"
+  },
+  "secciones": [
+    {
+      "id": "empleo",
+      "nombre": "Empleo y automatización",
+      "icono": "💼",
+      "items": [
+        {
+          "icono": "💻",
+          "titular": "Qué revisa un analista de automatización",
+          "resumen": "Un anuncio del 22 de diciembre en La Libertad describe un puesto de automatización de procesos con bots de software. Pide analizar tareas, desarrollar flujos y probarlos. Para tu portafolio o una entrevista, simulá el traslado de datos entre dos hojas e indicá qué pasa cuando falta un campo.",
+          "dato": "3 tareas",
+          "dato_etiqueta": "analizar, automatizar y probar",
+          "fuente": "Optima Consultores · Anuncio en Tecoloco",
+          "url": "https://www.tecoloco.com.sv/1136761/analista-de-sistemas.aspx"
+        }
+      ]
+    },
+    {
+      "id": "robotica",
+      "nombre": "Robótica industrial",
+      "icono": "🤖",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "Simular antes de cambiar una línea",
+          "resumen": "La Universidad Don Bosco describe un laboratorio de simulación para ensayar procesos antes de construir prototipos. Si estudiás electrónica o trabajás en una planta salvadoreña, un ejercicio es simular cómo responde una banda cuando falla un sensor. Si dirigís un taller, esa prueba ayuda a precisar qué debe revisar el equipo.",
+          "dato": "1 escenario",
+          "dato_etiqueta": "falla de sensor en una simulación",
+          "fuente": "Universidad Don Bosco · Instituto de Investigación e Innovación en Electrónica",
+          "url": "https://www.udb.edu.sv/udb/pagina/servicios_a_empresas_instituto_de_investigacion_e_innovacion_en_electronica"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "El anuncio de empleo se presenta como ejemplo de tareas. La fecha del taller corresponde a la programación publicada por ISEADE–FEPADE."
+}

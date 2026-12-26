@@ -6,7 +6,14 @@
     <description>Noticias breves sobre inteligencia artificial, robótica y empleo en El Salvador.</description>
     <language>es-SV</language>
     <atom:link href="https://ramayako.github.io/IA-Robots-y-Empleo-SV/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 14:04:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:06:22 GMT</lastBuildDate>
+    <item>
+      <title>26 de diciembre de 2026 — Un taller para prototipar con IA</title>
+      <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-26</link>
+      <guid isPermaLink="false">ia-robots-empleo-sv-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 14:06:22 GMT</pubDate>
+      <description>ISEADE–FEPADE programó para el 28 de enero de 2027 un taller presencial en Antiguo Cuscatlán. Los equipos usarán Lovable para crear y probar prototipos sin escribir código. El programa pide título universitario.</description>
+    </item>
     <item>
       <title>24 de diciembre de 2026 — Deploy prepara su primera generación</title>
       <link>https://ramayako.github.io/IA-Robots-y-Empleo-SV/?edicion=2026-12-24</link>

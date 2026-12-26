@@ -1,54 +1,54 @@
 {
-  "fecha": "2026-12-24",
-  "fecha_texto": "Jueves, 24 de diciembre de 2026",
-  "actualizado": "24 dic 2026",
+  "fecha": "2026-12-26",
+  "fecha_texto": "Sábado, 26 de diciembre de 2026",
+  "actualizado": "26 dic 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
-    "etiqueta": "IA y robótica aplicada",
-    "titular": "Deploy prepara su primera generación",
-    "resumen": "Diario El Mundo reportó que Google Cloud y Key Institute se incorporaron a Deploy, una aceleradora de IA y robótica en San Salvador. El programa prevé iniciar actividades con su primera generación en febrero de 2027.",
-    "para_ti": "Si trabajás o estudiás en un equipo técnico, prepará una demostración que muestre qué problema resuelve tu prototipo y cómo lo probaste. Si dirigís una pyme, ese mismo criterio ayuda a evaluar una propuesta antes de invertir.",
-    "fuente": "Diario El Mundo · Programa Deploy",
-    "url": "https://diario.elmundo.sv/inteligencia-artificial/google-cloud-y-tether-se-suman-a-programa-salvadoreno-de-aceleracion-de-empresas-emergentes-de-ia",
-    "visual_numero": "Feb 2027",
-    "visual_etiqueta": "inicio previsto",
-    "visual_extra": "IA + robótica",
-    "visual_extra_etiqueta": "San Salvador"
+    "etiqueta": "IA y formación",
+    "titular": "Un taller para prototipar con IA",
+    "resumen": "ISEADE–FEPADE programó para el 28 de enero de 2027 un taller presencial en Antiguo Cuscatlán. Los equipos usarán Lovable para crear y probar prototipos sin escribir código. El programa pide título universitario.",
+    "para_ti": "Si trabajás en una pyme o ayudás en un negocio familiar, elegí una tarea concreta, como reservar citas. Probá una sola pantalla con datos ficticios y observá si otra persona logra completar la reserva.",
+    "fuente": "ISEADE–FEPADE · Ficha del Executive Lab",
+    "url": "https://iseade.edu.sv/%20executive-lab-creacion-de-prototipos-digitales-con-ia-sin-programacion-noviembre-2026-2/",
+    "visual_numero": "28 ene",
+    "visual_etiqueta": "inicio anunciado · 2027",
+    "visual_extra": "3 sesiones",
+    "visual_extra_etiqueta": "Antiguo Cuscatlán"
   },
   "secciones": [
     {
-      "id": "habilidades",
-      "nombre": "Formación y automatización",
-      "icono": "💻",
+      "id": "empleo",
+      "nombre": "Empleo y automatización",
+      "icono": "💼",
       "items": [
         {
-          "icono": "🧰",
-          "titular": "Formación remota en Salesforce",
-          "resumen": "Fundación Caprile gestiona un programa remoto y gratuito orientado a la certificación Platform App Builder para salvadoreños residentes en el país. Si estudiás o trabajás en TI, una práctica es configurar un aviso cuando quede pendiente un seguimiento a un cliente ficticio. Si tenés un negocio familiar, ese ejemplo ayuda a decidir qué recordatorios conviene automatizar.",
-          "dato": "En línea",
-          "dato_etiqueta": "consultá fechas y requisitos con la fundación",
-          "fuente": "Silverline Central America · Patrocinador del programa",
-          "url": "https://silverlinecentralamerica.com/boot-camp/"
+          "icono": "💻",
+          "titular": "Qué revisa un analista de automatización",
+          "resumen": "Un anuncio del 22 de diciembre en La Libertad describe un puesto de automatización de procesos con bots de software. Pide analizar tareas, desarrollar flujos y probarlos. Para tu portafolio o una entrevista, simulá el traslado de datos entre dos hojas e indicá qué pasa cuando falta un campo.",
+          "dato": "3 tareas",
+          "dato_etiqueta": "analizar, automatizar y probar",
+          "fuente": "Optima Consultores · Anuncio en Tecoloco",
+          "url": "https://www.tecoloco.com.sv/1136761/analista-de-sistemas.aspx"
         }
       ]
     },
     {
-      "id": "ia_aplicada",
-      "nombre": "IA en el campo",
-      "icono": "🌱",
+      "id": "robotica",
+      "nombre": "Robótica industrial",
+      "icono": "🤖",
       "items": [
         {
-          "icono": "🌦️",
-          "titular": "Pronósticos con IA para zonas agrícolas",
-          "resumen": "Earth-2 El Salvador combina datos de estaciones del MARN con simulaciones y modelos de IA para desarrollar pronósticos locales. Para las familias que cultivan y quienes coordinan cuadrillas, una previsión por zona podría ayudar a planificar la cosecha. La fecha de acceso público sigue por confirmarse.",
-          "dato": "En desarrollo",
-          "dato_etiqueta": "pronóstico para zonas específicas",
-          "fuente": "El Diario de Hoy · Earth-2 El Salvador",
-          "url": "https://www.elsalvador.com/noticias/nacional/inteligencia-artificial-pronostico-meteorologico/1306804/2026/"
+          "icono": "🧰",
+          "titular": "Simular antes de cambiar una línea",
+          "resumen": "La Universidad Don Bosco describe un laboratorio de simulación para ensayar procesos antes de construir prototipos. Si estudiás electrónica o trabajás en una planta salvadoreña, un ejercicio es simular cómo responde una banda cuando falla un sensor. Si dirigís un taller, esa prueba ayuda a precisar qué debe revisar el equipo.",
+          "dato": "1 escenario",
+          "dato_etiqueta": "falla de sensor en una simulación",
+          "fuente": "Universidad Don Bosco · Instituto de Investigación e Innovación en Electrónica",
+          "url": "https://www.udb.edu.sv/udb/pagina/servicios_a_empresas_instituto_de_investigacion_e_innovacion_en_electronica"
         }
       ]
     }
   ],
-  "nota_editorial": "Las fechas previstas corresponden a los anuncios disponibles. Los ejercicios son ejemplos para aplicar las habilidades en El Salvador."
+  "nota_editorial": "El anuncio de empleo se presenta como ejemplo de tareas. La fecha del taller corresponde a la programación publicada por ISEADE–FEPADE."
 }
