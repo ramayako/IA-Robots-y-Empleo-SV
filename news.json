@@ -1,54 +1,54 @@
 {
-  "fecha": "2026-12-26",
-  "fecha_texto": "Sábado, 26 de diciembre de 2026",
-  "actualizado": "26 dic 2026",
+  "fecha": "2026-12-28",
+  "fecha_texto": "Lunes, 28 de diciembre de 2026",
+  "actualizado": "28 dic 2026",
   "minutos": 2,
   "cantidad_notas": 3,
   "portada": {
-    "etiqueta": "IA y formación",
-    "titular": "Un taller para prototipar con IA",
-    "resumen": "ISEADE–FEPADE programó para el 28 de enero de 2027 un taller presencial en Antiguo Cuscatlán. Los equipos usarán Lovable para crear y probar prototipos sin escribir código. El programa pide título universitario.",
-    "para_ti": "Si trabajás en una pyme o ayudás en un negocio familiar, elegí una tarea concreta, como reservar citas. Probá una sola pantalla con datos ficticios y observá si otra persona logra completar la reserva.",
-    "fuente": "ISEADE–FEPADE · Ficha del Executive Lab",
-    "url": "https://iseade.edu.sv/%20executive-lab-creacion-de-prototipos-digitales-con-ia-sin-programacion-noviembre-2026-2/",
-    "visual_numero": "28 ene",
-    "visual_etiqueta": "inicio anunciado · 2027",
-    "visual_extra": "3 sesiones",
-    "visual_extra_etiqueta": "Antiguo Cuscatlán"
+    "etiqueta": "Formación en robótica",
+    "titular": "ITCA gradúa a su primera generación de técnicos",
+    "resumen": "ITCA–FEPADE informó el 14 de diciembre que graduó a los primeros 18 técnicos de Informática Inteligente y Manufactura Inteligente. Estudiaron en modalidad dual en Santa Tecla y Santa Ana, con práctica en robótica industrial y automatización.",
+    "para_ti": "Si estudiás y tu familia está evaluando una carrera técnica, preguntá cómo se alternan las clases y las prácticas en empresa. Si supervisás una planta, una práctica guiada puede empezar por registrar y explicar por qué se detiene una línea.",
+    "fuente": "ITCA–FEPADE · Graduación de las primeras cohortes",
+    "url": "https://www.itca.edu.sv/2026/12/14/la-innovacion-tambien-lleva-sello-itca-fepade/",
+    "visual_numero": "18",
+    "visual_etiqueta": "primeros técnicos de ambas carreras",
+    "visual_extra": "Formación dual",
+    "visual_extra_etiqueta": "Santa Tecla y Santa Ana"
   },
   "secciones": [
     {
-      "id": "empleo",
-      "nombre": "Empleo y automatización",
-      "icono": "💼",
+      "id": "habilidades",
+      "nombre": "IA en operaciones",
+      "icono": "💻",
       "items": [
         {
-          "icono": "💻",
-          "titular": "Qué revisa un analista de automatización",
-          "resumen": "Un anuncio del 22 de diciembre en La Libertad describe un puesto de automatización de procesos con bots de software. Pide analizar tareas, desarrollar flujos y probarlos. Para tu portafolio o una entrevista, simulá el traslado de datos entre dos hojas e indicá qué pasa cuando falta un campo.",
-          "dato": "3 tareas",
-          "dato_etiqueta": "analizar, automatizar y probar",
-          "fuente": "Optima Consultores · Anuncio en Tecoloco",
-          "url": "https://www.tecoloco.com.sv/1136761/analista-de-sistemas.aspx"
+          "icono": "📋",
+          "titular": "Una charla sobre IA para gestionar proyectos",
+          "resumen": "Keiser University El Salvador anuncia una charla gratuita e híbrida sobre gerencia de proyectos y operaciones con IA para el 21 de enero de 2027, a las 6:30 p. m. Si coordinás un equipo o un negocio familiar, llevá un cronograma ficticio y compará los riesgos que señala la IA con los que identifica tu equipo.",
+          "dato": "21 ene",
+          "dato_etiqueta": "fecha anunciada · 2027",
+          "fuente": "Keiser University El Salvador · Agenda de charlas",
+          "url": "https://keiseruniversity.edu.sv/charlas/"
         }
       ]
     },
     {
-      "id": "robotica",
-      "nombre": "Robótica industrial",
-      "icono": "🤖",
+      "id": "empleo",
+      "nombre": "Empleo y datos",
+      "icono": "💼",
       "items": [
         {
-          "icono": "🧰",
-          "titular": "Simular antes de cambiar una línea",
-          "resumen": "La Universidad Don Bosco describe un laboratorio de simulación para ensayar procesos antes de construir prototipos. Si estudiás electrónica o trabajás en una planta salvadoreña, un ejercicio es simular cómo responde una banda cuando falla un sensor. Si dirigís un taller, esa prueba ayuda a precisar qué debe revisar el equipo.",
-          "dato": "1 escenario",
-          "dato_etiqueta": "falla de sensor en una simulación",
-          "fuente": "Universidad Don Bosco · Instituto de Investigación e Innovación en Electrónica",
-          "url": "https://www.udb.edu.sv/udb/pagina/servicios_a_empresas_instituto_de_investigacion_e_innovacion_en_electronica"
+          "icono": "📊",
+          "titular": "Cómo demostrar que sabés integrar datos",
+          "resumen": "Un anuncio ya vencido de San Salvador pedía SQL y herramientas ETL para extraer, transformar y cargar datos. Para una entrevista, practicá con registros ficticios de dos sucursales, unificá el formato de fechas y compará los totales antes y después. Si contratás, pedí que la persona explique cómo detectó registros duplicados.",
+          "dato": "3 pasos",
+          "dato_etiqueta": "extraer, transformar y cargar",
+          "fuente": "Optima Consultores · Ejemplo en Tecoloco",
+          "url": "https://www.tecoloco.com.sv/1125902/data-engineer.aspx?r=3-job-listing&source=mobile_app"
         }
       ]
     }
   ],
-  "nota_editorial": "El anuncio de empleo se presenta como ejemplo de tareas. La fecha del taller corresponde a la programación publicada por ISEADE–FEPADE."
+  "nota_editorial": "El perfil de empleo se incluye como ejemplo. La fecha de la charla corresponde al calendario del organizador."
 }
