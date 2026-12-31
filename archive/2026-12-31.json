@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-31",
+  "fecha_texto": "Jueves, 31 de diciembre de 2026",
+  "actualizado": "31 dic 2026",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "IA en el trabajo",
+    "titular": "Formación en IA para la atención al público",
+    "resumen": "La ESIAP y la ANIA convocaron a empleados públicos salvadoreños a una certificación en IA aplicada a sus tareas. La convocatoria destaca la revisión humana de los resultados y la protección de los datos de la ciudadanía.",
+    "para_ti": "Si atendés trámites, practicá con una guía pública. Pedí un borrador en lenguaje sencillo y cotejá los requisitos con el original. Esa revisión ayuda a que las familias reciban instrucciones claras y correctas.",
+    "fuente": "Dinero.com.sv · Convocatoria de formación",
+    "url": "https://dinero.com.sv/tecnologia/esiap-y-ania-promueven-capacitacion-en-ia-para-empleados-del-sector-publico/",
+    "visual_numero": "1 guía",
+    "visual_etiqueta": "ejercicio con información pública",
+    "visual_extra": "Revisión humana",
+    "visual_extra_etiqueta": "antes de compartir"
+  },
+  "secciones": [
+    {
+      "id": "habilidades",
+      "nombre": "Formación técnica",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🎓",
+          "titular": "Computación técnica en Chalatenango",
+          "resumen": "ITCHA–ÁGAPE anunció una jornada de inducción del 11 al 15 de enero de 2027 para su Técnico en Ingeniería en Computación. La carrera semipresencial dura dos años e incluye bases de datos y desarrollo de aplicaciones. Si estás terminando bachillerato, consultá con tu familia qué días requieren traslado y cómo se solicitan las becas anunciadas.",
+          "dato": "11–15 ene",
+          "dato_etiqueta": "inducción anunciada · 2027",
+          "fuente": "ITCHA–ÁGAPE · Aviso de nuevo ingreso",
+          "url": "https://es.linkedin.com/posts/itcha_itchainscripci%C3%B3n012027-itcha-s%C3%BAmatealau-activity-7534689290711179264-frKE"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Empleo y automatización",
+      "icono": "💼",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "Cómo probar una integración antes de lanzarla",
+          "resumen": "Un anuncio de La Libertad describe un puesto que conecta sistemas de gestión empresarial (ERP) con otras aplicaciones y prueba los cambios antes de instalarlos. Si estudiás, trabajás en sistemas o contratás para una pyme, ensayá con un pedido ficticio y comprobá que llegue al inventario una sola vez.",
+          "dato": "1 pedido",
+          "dato_etiqueta": "ejercicio para comprobar la integración",
+          "fuente": "Tecoloco · Ejemplo de perfil de integraciones ERP",
+          "url": "https://www.tecoloco.com.sv/1121685/administrador-de-base-de-datos.aspx?r=4-job-listing"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "El anuncio laboral ilustra tareas de un puesto. Consultá al ITCHA por cupos y condiciones de las becas."
+}
