@@ -1,0 +1,54 @@
+{
+  "fecha": "2027-01-02",
+  "fecha_texto": "Sábado, 2 de enero de 2027",
+  "actualizado": "2 ene 2027",
+  "minutos": 2,
+  "cantidad_notas": 3,
+  "portada": {
+    "etiqueta": "IA y análisis de datos",
+    "titular": "Power BI con IA en el calendario de enero",
+    "resumen": "ITCA–FEPADE programó para el 16 de enero un curso virtual avanzado de Power BI con herramientas de IA. Su catálogo también anuncia un módulo inicial de análisis de datos con Power BI para la misma fecha.",
+    "para_ti": "Si trabajás en una pyme o estudiás administración, practicá con un reporte de inventario ficticio. Compará los totales del tablero con la hoja original antes de compartirlo. Si vas a inscribirte, revisá con tu familia el horario y el costo.",
+    "fuente": "ITCA–FEPADE · Catálogo de cursos",
+    "url": "https://www.itca.edu.sv/cursos-sedes/?id=1329&modo=detalles&porarea=2",
+    "visual_numero": "16 ene",
+    "visual_etiqueta": "inicio programado · 2027",
+    "visual_extra": "$75",
+    "visual_extra_etiqueta": "costo anunciado del curso avanzado"
+  },
+  "secciones": [
+    {
+      "id": "empleo",
+      "nombre": "Empleo y automatización",
+      "icono": "💼",
+      "items": [
+        {
+          "icono": "🧰",
+          "titular": "Qué hace un técnico mecatrónico en Metapán",
+          "resumen": "Una ficha de Holcim para su planta El Ronco describe tareas de mantenimiento de sistemas automatizados, lectura de diagramas y registro de fallas. Si estudiás mecatrónica o capacitás personal, usá el perfil como ejemplo. En una simulación, documentá qué falló, cómo lo comprobaste y cómo verificaste la reparación.",
+          "dato": "3 pasos",
+          "dato_etiqueta": "documentar la falla, la prueba y la reparación",
+          "fuente": "Holcim El Salvador · Ejemplo de perfil técnico",
+          "url": "https://careers.holcimgroup.com/holcim_elsalvador/job/Metap%C3%A1n-T%C3%A9cnico-Mecatr%C3%B3nico-SA-2211/1381102457/"
+        }
+      ]
+    },
+    {
+      "id": "habilidades",
+      "nombre": "Formación y primer empleo",
+      "icono": "💻",
+      "items": [
+        {
+          "icono": "🎓",
+          "titular": "De la formación tecnológica al primer empleo",
+          "resumen": "FUSALMO informó el 3 de diciembre que 119 jóvenes de San Salvador y Santa Ana terminaron su formación en áreas como automatización del hogar, análisis de datos y mercadeo con IA. El siguiente paso anunciado es vincularlos con empresas. Si buscás tu primer empleo, prepará un proyecto breve que puedas mostrar y explicar en una entrevista.",
+          "dato": "119",
+          "dato_etiqueta": "jóvenes que completaron la formación",
+          "fuente": "FUSALMO · Informe de cierre de la formación",
+          "url": "https://fusalmo.org/119-jovenes-fortalecen-sus-competencias-tecnologicas-y-amplian-sus-oportunidades-de-desarrollo-profesional/"
+        }
+      ]
+    }
+  ],
+  "nota_editorial": "El perfil de Holcim se incluye como ejemplo. La vinculación con empresas anunciada por FUSALMO es un paso posterior a la formación."
+}
